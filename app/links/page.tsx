@@ -3,10 +3,10 @@ import Image from 'next/image'
 import { Reveal } from '@/components/animations/reveal'
 import { Brilho } from '@/components/effects/brilho'
 import { site, wa } from '@/config/site'
-import { links, waTexto } from '@/lib/content/copy'
+import { clientes, links, waTexto } from '@/lib/content/copy'
 
 /**
- * Linkbio do Instagram. noindex, fora do sitemap, 4 links.
+ * Linkbio do Instagram. noindex, fora do sitemap, 5 links (o último é a área do cliente).
  * Padrão da casa: card horizontal com foto, altura fixa (variants/linkbio.md).
  */
 export const metadata: Metadata = {
@@ -46,6 +46,13 @@ const LINKS = [
     foto: '/fotos/fachada.jpg',
     pos: '0% 55%',
     cor: 'var(--color-ceu)',
+  },
+  {
+    ...clientes.link,
+    href: '/clientes',
+    foto: '/clientes/cameras.png',
+    pos: '50% 50%',
+    cor: 'var(--color-menta)',
   },
 ]
 

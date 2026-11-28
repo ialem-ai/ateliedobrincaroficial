@@ -46,6 +46,12 @@ export function Footer() {
             >
               {site.social.instagramHandle}
             </a>
+            <Link
+              href="/clientes"
+              className="font-bold text-[var(--color-violeta)] hover:underline"
+            >
+              {rodape.clientes}
+            </Link>
             <Link href="/privacidade" className="text-[var(--color-ink-soft)] hover:underline">
               {rodape.privacidade}
             </Link>

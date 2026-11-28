@@ -286,6 +286,7 @@ export const waTexto = {
   site: 'Oi! Vim pelo site e queria agendar uma visita ao Ateliê.',
   lp: 'Oi! Vi o anúncio e queria agendar uma visita ao Ateliê.',
   links: 'Oi! Vim pelo Instagram e queria agendar uma visita ao Ateliê.',
+  clientes: 'Oi! Sou cliente do Ateliê e preciso de ajuda com o meu código ou a minha senha.',
 } as const
 
 /**
@@ -410,7 +411,39 @@ export const links = {
   ],
 } as const
 
+/**
+ * Área do cliente (/clientes). Pedido da ponte com o sim do Junior (28/11).
+ * Vai crescer: cada serviço novo para famílias e equipe é um item a mais em `itens`.
+ * O site só linka; não guarda dado de família nem faz login.
+ */
+export const clientes = {
+  titulo: 'Para clientes',
+  frase: 'Para as famílias e a equipe do Ateliê. Pelo Brincar formamos o futuro!',
+  itens: [
+    {
+      titulo: 'App Câmeras Ateliê',
+      texto:
+        'Acompanhe as salas pelo celular. Entre com o código e a senha que o Ateliê entregou para você.',
+      dica: 'No celular, o app mostra como instalar; depois é só abrir pelo ícone Câmeras Ateliê.',
+      acao: 'Abrir o app',
+      href: 'https://cameras.ateliedobrincaroficial.com.br/',
+      imagem: '/clientes/cameras.png',
+    },
+  ],
+  ajuda: {
+    texto: 'Perdeu o código ou a senha?',
+    acao: 'Fale com a gente',
+  },
+  /** card no /links (bio do Instagram) */
+  link: {
+    titulo: 'Para clientes',
+    texto: 'Câmeras e serviços para as famílias do Ateliê.',
+    acao: 'Entrar na área',
+  },
+} as const
+
 export const rodape = {
   frase: 'Espaço de desenvolvimento infantil para crianças de 6 meses a 3 anos.',
   privacidade: 'Privacidade',
+  clientes: 'Para clientes',
 } as const
